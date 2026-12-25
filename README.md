@@ -1,7 +1,7 @@
-﻿# Digital Forensics & Evidence Investigation Lab
+# Digital Forensics & Evidence Investigation Lab
 
 ## Overview
-
+<img width="1896" height="862" alt="Screenshot 2026-12-25 121027" src="https://github.com/user-attachments/assets/ee61da45-6b38-47d9-bce2-3543bd4e4cce" />
 A cybersecurity portfolio project demonstrating digital evidence
 verification, forensic timeline analysis, controlled tampering
 detection and deleted file recovery using synthetic training data.
