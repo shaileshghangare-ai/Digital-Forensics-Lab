@@ -1,0 +1,11 @@
+reports/
+working_copy/
+screenshots/
+__pycache__/
+*.pyc
+*.bak
+*.img
+*.E01
+.env
+venv/
+.venv/

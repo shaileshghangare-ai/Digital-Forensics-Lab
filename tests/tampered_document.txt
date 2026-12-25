@@ -1,0 +1,5 @@
+Digital Forensics Training Evidence
+Case ID: DF-2026-001
+Classification: Synthetic Training Data
+This document is created for forensic investigation practice.
+SIMULATED UNAUTHORIZED MODIFICATION

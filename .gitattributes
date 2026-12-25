@@ -1,0 +1,2 @@
+evidence/** -text
+tests/tampered_document.txt -text
